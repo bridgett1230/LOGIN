@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Sistema de Autenticación</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Firebase App (el núcleo de Firebase) -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <!-- Firebase Auth -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <!-- Firebase Firestore (opcional) -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">AuthSystem</div>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Inicio</a>
+            <a href="login.html">Iniciar Sesión</a>
+            <a href="register.html" class="btn btn-outline">Registrarse</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Bienvenido a Nuestra Plataforma</h1>
+        <p>Descubre una nueva forma de gestionar tus credenciales de forma segura y eficiente.</p>
+        <div class="hero-buttons">
+            <a href="login.html" class="btn">Iniciar Sesión</a>
+            <a href="register.html" class="btn btn-outline">Registrarse</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Seguridad Avanzada</h3>
+            <p>Protección de datos con cifrado de última generación.</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-bolt"></i>
+            <h3>Rápido y Eficiente</h3>
+            <p>Acceso instantáneo a tu cuenta en cualquier momento.</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Diseño Responsivo</h3>
+            <p>Funciona perfectamente en todos tus dispositivos.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 AuthSystem. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

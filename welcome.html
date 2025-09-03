@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido - AuthSystem</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Firebase App (el núcleo de Firebase) -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <!-- Firebase Auth -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <!-- Firebase Firestore (opcional) -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">AuthSystem</div>
+        <nav class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="#" id="logoutBtn" class="btn btn-outline">Cerrar Sesión</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="welcome-container">
+            <i class="fas fa-check-circle" style="font-size: 4rem; color: #4CAF50; margin-bottom: 1.5rem;"></i>
+            <h1 id="welcomeMessage">¡Bienvenido/a!</h1>
+            <p>Has iniciado sesión correctamente en tu cuenta.</p>
+            <p>Ahora tienes acceso a todas las funciones de nuestra plataforma.</p>
+            
+            <div class="user-actions" style="margin-top: 2rem;">
+                <a href="index.html" class="btn">Ir al Inicio</a>
+                <button id="logoutBtn2" class="btn btn-outline" style="margin-left: 1rem;">Cerrar Sesión</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AuthSystem. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
